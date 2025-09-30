@@ -1,0 +1,43 @@
+# Python bytecode and virtualenvs
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+.envrc
+*.env
+
+# Build/test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Large/local data (mounted at runtime via volumes)
+data/**
+
+# VCS/IDE/editor
+.git
+.gitignore
+.gitattributes
+.vscode/
+.idea/
+*.iml
+
+# Notebooks
+*.ipynb_checkpoints
+
+# Node (if present)
+node_modules/
+yarn.lock
+package-lock.json
+npm-debug.log*
+
+# Docker overrides
+docker-compose.override.yml

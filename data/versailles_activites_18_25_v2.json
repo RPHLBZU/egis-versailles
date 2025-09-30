@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "version_date": "20250929",
+    "url": "https://www.chateauversailles.fr/preparer-ma-visite/billets-tarifs"
+  },
+  "items": [
+    {
+      "nom_billet": "Visite 18-25 ans - Marie-Antoinette en privé",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "visite_18_25",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "0 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; rendez-vous à l’Aile des Ministres Nord ; billet d’entrée au Château requis le même jour (même si gratuit pour -26 ans UE)",
+      "age_mini": 18,
+      "age_maxi": 25,
+      "conditions_tarif_reduit": "Avoir le pass culture"
+    },
+    {
+      "nom_billet": "Visite 18-25 ans - Lieux cachés",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "visite_18_25",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "0 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; rendez-vous à l’Aile des Ministres Nord ; billet d’entrée au Château requis le même jour (même si gratuit pour -26 ans UE)",
+      "age_mini": 18,
+      "age_maxi": 25,
+      "conditions_tarif_reduit": "Avoir le pass culture"
+    },
+    {
+      "nom_billet": "Visite 18-25 ans - Dress code à la Cour",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "visite_18_25",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "0 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; rendez-vous à l’Aile des Ministres Nord ; billet d’entrée au Château requis le même jour (même si gratuit pour -26 ans UE)",
+      "age_mini": 18,
+      "age_maxi": 25,
+      "conditions_tarif_reduit": "Avoir le pass culture"
+    },
+    {
+      "nom_billet": "Visite 18-25 ans - Louis XIV à Versailles",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "visite_18_25",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "0 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; rendez-vous à l’Aile des Ministres Nord ; billet d’entrée au Château requis le même jour (même si gratuit pour -26 ans UE)",
+      "age_mini": 18,
+      "age_maxi": 25,
+      "conditions_tarif_reduit": "Avoir le pass culture"
+    },
+    {
+      "nom_billet": "Atelier 18-25 ans - Broderie à la Cour",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "atelier_18_25",
+      "tarif_plein": "12 €",
+      "tarif_reduit": "0 €",
+      "jours_horaires_particuliers": "Durée 2h ; rendez-vous à l’Aile des Ministres Nord ; billet d’entrée au Château requis le même jour (même si gratuit pour -26 ans UE)",
+      "age_mini": 18,
+      "age_maxi": 25,
+      "conditions_tarif_reduit": "Avoir le pass culture"
+    },
+    {
+      "nom_billet": "Atelier 18-25 ans - Peindre le monde en aquarelle",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "atelier_18_25",
+      "tarif_plein": "12 €",
+      "tarif_reduit": "0 €",
+      "jours_horaires_particuliers": "Durée 2h ; rendez-vous à l’Aile des Ministres Nord ; billet d’entrée au Château requis le même jour (même si gratuit pour -26 ans UE)",
+      "age_mini": 18,
+      "age_maxi": 25,
+      "conditions_tarif_reduit": "Avoir le pass culture"
+    }
+  ]
+}

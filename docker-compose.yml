@@ -1,0 +1,50 @@
+services:
+  streamlit:
+    build: .
+    image: versailles-agent:latest
+    container_name: versailles_streamlit
+    env_file:
+      - .env
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./:/app
+    command: ["streamlit", "run", "src/versailles_agent/apps/streamlit/MultiAgentApp.py", "--server.address=0.0.0.0", "--server.port=8501"]
+    depends_on:
+      - indexer
+
+  api:
+    build: .
+    image: versailles-agent:latest
+    container_name: versailles_api
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./:/app
+    command: ["uvicorn", "versailles_agent.apps.api.server:app", "--host", "0.0.0.0", "--port", "8000"]
+    depends_on:
+      - indexer
+
+  indexer:
+    build: .
+    image: versailles-agent:latest
+    container_name: versailles_indexer
+    env_file:
+      - .env
+    volumes:
+      - ./:/app
+    command: ["python", "-c", "from versailles_agent.rag.data_folder_index import index_data_folder; index_data_folder(data_dir='data', output_dir='data/index/faiss_enhanced')"]
+    restart: "no"
+
+  ngrok:
+    image: ngrok/ngrok:alpine
+    container_name: versailles_ngrok
+    env_file:
+      - .env
+    depends_on:
+      - api
+    # Use a reserved URL if provided via NGROK_URL, e.g. https://hackversailles-1-dsbz.ngrok.app
+    command: ["http", "--authtoken", "${NGROK_AUTHTOKEN}", "--url", "${NGROK_URL}", "api:8000"]
+

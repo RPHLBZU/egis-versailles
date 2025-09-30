@@ -1,0 +1,3 @@
+[console_scripts]
+versailles-app = versailles_agent.apps.streamlit.App:main
+versailles-multiagent = versailles_agent.apps.streamlit.MultiAgentApp:run_app

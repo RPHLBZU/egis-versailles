@@ -1,0 +1,210 @@
+{
+  "metadata": {
+    "version_date": "20250929",
+    "url": "https://www.chateauversailles.fr/preparer-ma-visite/billets-tarifs"
+  },
+  "items": [
+    {
+      "nom_billet": "Billet Château",
+      "secteurs_inclus": [
+        "chateau",
+        "jardins",
+        "expositions temporaires",
+        "salle du jeu de paume",
+        "jardins",
+        "parc"
+      ],
+      "type_billet": "entree",
+      "tarif_plein": "21.00€",
+      "tarif_reduit": "13.00€",
+      "jours_horaires_particuliers": "jardins du 1er novembre au 30 mars",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_gratuite": "pour les accès aux collections permanentes, voir 'https://www.chateauversailles.fr/sites/default/files/exonerations_fr_3.pdf'; L'accès au Château, Les lieux les plus célèbres comme la galerie des Glaces, le Grand Appartement du Roi, la Galerie des Batailles et au domaine de Trianon est gratuit pour les moins de 18 ans (moins de 26 ans pour les résidents de l'Union Européenne. L'accès à la galerie des Carrosses est gratuit (ouverture les week-ends et durant les vacances de Noël). L'accès au Domaine de Marly, à quelques kilomètres du Parc, est gratuit pour tous les visiteurs.",
+      "conditions_tarif_reduit": "adhérents des sociétés d’amis des musées nationaux, titulaires d’une carte famille nombreuse française, visiteurs acquittant le droit d’entrée avec des Chèques-Vacances (ANCV) (paiement avec des Chèques-Vacances sur place  uniquement). "
+    },
+    {
+      "nom_billet": "Billet d'entrée passeport + Visite en réalité virtuelle",
+      "secteurs_inclus": [
+        "chateau",
+        "domaine de trianon",
+        "expositions temporaires",
+        "galerie des carrosses",
+        "salle du jeu de paume",
+        "jardins",
+        "parc"
+      ],
+      "type_billet": "entree",
+      "tarif_plein": "45.00€",
+      "tarif_reduit": null,
+      "jours_horaires_particuliers": null,
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_gratuite": "pour les accès aux collections permanentes, voir 'https://www.chateauversailles.fr/sites/default/files/exonerations_fr_3.pdf'; L'accès au Château, Les lieux les plus célèbres comme la galerie des Glaces, le Grand Appartement du Roi, la Galerie des Batailles et au domaine de Trianon est gratuit pour les moins de 18 ans (moins de 26 ans pour les résidents de l'Union Européenne. L'accès à la galerie des Carrosses est gratuit (ouverture les week-ends et durant les vacances de Noël). L'accès au Domaine de Marly, à quelques kilomètres du Parc, est gratuit pour tous les visiteurs.",
+      "conditions_tarif_reduit": "adhérents des sociétés d’amis des musées nationaux, titulaires d’une carte famille nombreuse française, visiteurs acquittant le droit d’entrée avec des Chèques-Vacances (ANCV) (paiement avec des Chèques-Vacances sur place  uniquement). "
+    },
+    {
+      "nom_billet": "Billet d'entrée chateau + Visite en réalité virtuelle",
+      "secteurs_inclus": [
+        "chateau",
+        "expositions temporaires",
+        "galerie des carrosses",
+        "salle du jeu de paume",
+        "parc"
+      ],
+      "type_billet": "entree",
+      "tarif_plein": "45.00€",
+      "tarif_reduit": null,
+      "jours_horaires_particuliers": "nc",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_gratuite": "pour les accès aux collections permanentes, voir 'https://www.chateauversailles.fr/sites/default/files/exonerations_fr_3.pdf'; L'accès au Château, Les lieux les plus célèbres comme la galerie des Glaces, le Grand Appartement du Roi, la Galerie des Batailles et au domaine de Trianon est gratuit pour les moins de 18 ans (moins de 26 ans pour les résidents de l'Union Européenne. L'accès à la galerie des Carrosses est gratuit (ouverture les week-ends et durant les vacances de Noël). L'accès au Domaine de Marly, à quelques kilomètres du Parc, est gratuit pour tous les visiteurs.",
+      "conditions_tarif_reduit": "adhérents des sociétés d’amis des musées nationaux, titulaires d’une carte famille nombreuse française, visiteurs acquittant le droit d’entrée avec des Chèques-Vacances (ANCV) (paiement avec des Chèques-Vacances sur place  uniquement). "
+    },
+    {
+      "nom_billet": "Réalité virtuelle : Les jardins disparus du Roi Soleil",
+      "secteurs_inclus": [
+        "galerie des carrosses",
+        "salle du jeu de paume",
+        "jardins",
+        "parc"
+      ],
+      "type_billet": "entree",
+      "tarif_plein": "15.00€",
+      "tarif_reduit": "nc",
+      "jours_horaires_particuliers": "jardins du 1er novembre au 30 mars",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_gratuite": "pour les accès aux collections permanentes, voir 'https://www.chateauversailles.fr/sites/default/files/exonerations_fr_3.pdf'; L'accès au Château, Les lieux les plus célèbres comme la galerie des Glaces, le Grand Appartement du Roi, la Galerie des Batailles et au domaine de Trianon est gratuit pour les moins de 18 ans (moins de 26 ans pour les résidents de l'Union Européenne. L'accès à la galerie des Carrosses est gratuit (ouverture les week-ends et durant les vacances de Noël). L'accès au Domaine de Marly, à quelques kilomètres du Parc, est gratuit pour tous les visiteurs.",
+      "conditions_tarif_reduit": "adhérents des sociétés d’amis des musées nationaux, titulaires d’une carte famille nombreuse française, visiteurs acquittant le droit d’entrée avec des Chèques-Vacances (ANCV) (paiement avec des Chèques-Vacances sur place  uniquement). "
+    },
+    {
+      "nom_billet": "Billet Trianon",
+      "secteurs_inclus": [
+        "domaine de trianon",
+        "expositions temporaires",
+        "galerie des carrosses",
+        "salle du jeu de paume",
+        "jardins",
+        "parc"
+      ],
+      "type_billet": "entree",
+      "tarif_plein": "12.00€",
+      "tarif_reduit": "8.00€",
+      "jours_horaires_particuliers": "jardins du 1er novembre au 30 mars",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_gratuite": "pour les accès aux collections permanentes, voir 'https://www.chateauversailles.fr/sites/default/files/exonerations_fr_3.pdf'; L'accès au Château, Les lieux les plus célèbres comme la galerie des Glaces, le Grand Appartement du Roi, la Galerie des Batailles et au domaine de Trianon est gratuit pour les moins de 18 ans (moins de 26 ans pour les résidents de l'Union Européenne. L'accès à la galerie des Carrosses est gratuit (ouverture les week-ends et durant les vacances de Noël). L'accès au Domaine de Marly, à quelques kilomètres du Parc, est gratuit pour tous les visiteurs.",
+      "conditions_tarif_reduit": "adhérents des sociétés d’amis des musées nationaux, titulaires d’une carte famille nombreuse française, visiteurs acquittant le droit d’entrée avec des Chèques-Vacances (ANCV) (paiement avec des Chèques-Vacances sur place  uniquement). "
+    },
+    {
+      "nom_billet": "Billet Domaine de Trianon + Tea Time (La Petite Venise)",
+      "secteurs_inclus": [
+        "domaine de trianon",
+        "expositions temporaires",
+        "galerie des carrosses",
+        "salle du jeu de paume",
+        "parc",
+        "tea time de la petite venise entre 15h45 et 17h45"
+      ],
+      "type_billet": "entree",
+      "tarif_plein": "24.00€",
+      "tarif_reduit": null,
+      "jours_horaires_particuliers": "jardins du 1er novembre au 30 mars",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_gratuite": "pour les accès aux collections permanentes, voir 'https://www.chateauversailles.fr/sites/default/files/exonerations_fr_3.pdf'; L'accès au Château, Les lieux les plus célèbres comme la galerie des Glaces, le Grand Appartement du Roi, la Galerie des Batailles et au domaine de Trianon est gratuit pour les moins de 18 ans (moins de 26 ans pour les résidents de l'Union Européenne. L'accès à la galerie des Carrosses est gratuit (ouverture les week-ends et durant les vacances de Noël). L'accès au Domaine de Marly, à quelques kilomètres du Parc, est gratuit pour tous les visiteurs.",
+      "conditions_tarif_reduit": "adhérents des sociétés d’amis des musées nationaux, titulaires d’une carte famille nombreuse française, visiteurs acquittant le droit d’entrée avec des Chèques-Vacances (ANCV) (paiement avec des Chèques-Vacances sur place  uniquement). "
+    },
+    {
+      "nom_billet": "Billet Domaine de Trianon + Tea Time (La Flotille)",
+      "secteurs_inclus": [
+        "domaine de trianon",
+        "expositions temporaires",
+        "galerie des carrosses",
+        "salle du jeu de paume",
+        "parc",
+        "tea time de la petite venise entre 15h45 et 17h45"
+      ],
+      "type_billet": "entree",
+      "tarif_plein": "24.00€",
+      "tarif_reduit": null,
+      "jours_horaires_particuliers": "jardins du 1er novembre au 30 mars",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_gratuite": "pour les accès aux collections permanentes, voir 'https://www.chateauversailles.fr/sites/default/files/exonerations_fr_3.pdf'; L'accès au Château, Les lieux les plus célèbres comme la galerie des Glaces, le Grand Appartement du Roi, la Galerie des Batailles et au domaine de Trianon est gratuit pour les moins de 18 ans (moins de 26 ans pour les résidents de l'Union Européenne. L'accès à la galerie des Carrosses est gratuit (ouverture les week-ends et durant les vacances de Noël). L'accès au Domaine de Marly, à quelques kilomètres du Parc, est gratuit pour tous les visiteurs.",
+      "conditions_tarif_reduit": "adhérents des sociétés d’amis des musées nationaux, titulaires d’une carte famille nombreuse française, visiteurs acquittant le droit d’entrée avec des Chèques-Vacances (ANCV) (paiement avec des Chèques-Vacances sur place  uniquement). "
+    },
+    {
+      "nom_billet": "Passeport",
+      "secteurs_inclus": [
+        "chateau",
+        "domaine de trianon",
+        "galerie des carrosses",
+        "jardins",
+        "expositions temporaires",
+        "salle du jeu de paume",
+        "jardins",
+        "parc"
+      ],
+      "type_billet": "entree",
+      "tarif_plein": "32.00€",
+      "tarif_reduit": "10.00€",
+      "jours_horaires_particuliers": null,
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_gratuite": "pour les accès aux collections permanentes, voir 'https://www.chateauversailles.fr/sites/default/files/exonerations_fr_3.pdf'; L'accès au Château, Les lieux les plus célèbres comme la galerie des Glaces, le Grand Appartement du Roi, la Galerie des Batailles et au domaine de Trianon est gratuit pour les moins de 18 ans (moins de 26 ans pour les résidents de l'Union Européenne. L'accès à la galerie des Carrosses est gratuit (ouverture les week-ends et durant les vacances de Noël). L'accès au Domaine de Marly, à quelques kilomètres du Parc, est gratuit pour tous les visiteurs.",
+      "conditions_tarif_reduit": "adhérents des sociétés d’amis des musées nationaux, titulaires d’une carte famille nombreuse française, visiteurs acquittant le droit d’entrée avec des Chèques-Vacances (ANCV) (paiement avec des Chèques-Vacances sur place  uniquement). "
+    },
+    {
+      "nom_billet": "Passeport et spectacle equestre",
+      "secteurs_inclus": [
+        "chateau",
+        "domaine de trianon",
+        "galerie des carrosses",
+        "jardins",
+        "expositions temporaires",
+        "salle du jeu de paume",
+        "jardins",
+        "parc",
+        "spectacle equestre de l'academie de versailles"
+      ],
+      "type_billet": "entree",
+      "tarif_plein": "59.00€",
+      "tarif_reduit": "24.00€",
+      "jours_horaires_particuliers": "jardins du 1er novembre au 30 mars",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_gratuite": "pour les accès aux collections permanentes, voir 'https://www.chateauversailles.fr/sites/default/files/exonerations_fr_3.pdf'; L'accès au Château, Les lieux les plus célèbres comme la galerie des Glaces, le Grand Appartement du Roi, la Galerie des Batailles et au domaine de Trianon est gratuit pour les moins de 18 ans (moins de 26 ans pour les résidents de l'Union Européenne. L'accès à la galerie des Carrosses est gratuit (ouverture les week-ends et durant les vacances de Noël). L'accès au Domaine de Marly, à quelques kilomètres du Parc, est gratuit pour tous les visiteurs.",
+      "conditions_tarif_reduit": "adhérents des sociétés d’amis des musées nationaux, titulaires d’une carte famille nombreuse française, visiteurs acquittant le droit d’entrée avec des Chèques-Vacances (ANCV) (paiement avec des Chèques-Vacances sur place  uniquement). "
+    },
+    {
+      "nom_billet": "Billet les grandes eaux musicales",
+      "secteurs_inclus": [
+        "jardins"
+      ],
+      "type_billet": "entree",
+      "tarif_plein": "11.00€",
+      "tarif_reduit": "10.00€",
+      "jours_horaires_particuliers": "Les samedis et dimanches du 5 avril au 26 octobre 2025,\n    Les mardis du 6 mai au 24 juin 2025,\n    Le vendredi 18 avril, le lundi 21 avril, le jeudi 8 mai, le jeudi 29 mai, le lundi 9 juin, le lundi 14 juillet et le vendredi 15 août",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_gratuite": "L'accès aux jardins est gratuit pour tous les visiteurs, tous les jours, sauf les jours des Grandes Eaux et Jardins Musicaux; L'accès au Parc est gratuit pour les piétons et cyclistes. ",
+      "conditions_tarif_reduit": "9€ accordé à partir de 30 personnes en billet daté par mail à billetterie@chateauversailles-spectacles.fr"
+    },
+    {
+      "nom_billet": "Billet les jardins musicaux",
+      "secteurs_inclus": [
+        "jardins"
+      ],
+      "type_billet": "entree",
+      "tarif_plein": "10.00€",
+      "tarif_reduit": "9.00€",
+      "jours_horaires_particuliers": "Tous les mardis, mercredis, jeudis et vendredis du 1 avril au 2 mai 2025 (sauf le vendredi 18 avril et le jeudi 1er mai),\n    Tous les mercredis, jeudis et vendredis du 7 mai au 27 juin 2025 (sauf le jeudi 8 mai, le jeudi 29 mai),\n    Tous les mardis, mercredis, jeudis et vendredis du 1 juillet au 31 octobre 2025 (sauf le jeudi 15 août, jour de Grandes Eaux Musicales)",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_gratuite": "L'accès aux jardins est gratuit pour tous les visiteurs, tous les jours, sauf les jours des Grandes Eaux et Jardins Musicaux; L'accès au Parc est gratuit pour les piétons et cyclistes. ",
+      "conditions_tarif_reduit": "9€ accordé à partir de 30 personnes en billet daté par mail à billetterie@chateauversailles-spectacles.fr"
+    }
+  ]
+}

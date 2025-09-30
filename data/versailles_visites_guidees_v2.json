@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "version_date": "20250929",
+    "url": "https://www.chateauversailles.fr/preparer-ma-visite/billets-tarifs?visite-tid=2",
+    "instruction generale": "Ce tarif s'applique en plus du droit d'entrée."
+  },
+  "items": [
+    {
+      "nom_billet": "Secrets de tournage : Belfort & Lupin en famille",
+      "secteurs_inclus": "auditorium - pavillon dufour",
+      "type_billet": "visite_guidée",
+      "tarif_plein": "0 €",
+      "tarif_reduit": null,
+      "jours_horaires_particuliers": "Durée 1h ; voir https://www.chateauversailles.fr/preparer-ma-visite/billets-tarifs?visite-tid=2",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée - Au service de sa majesté",
+      "secteurs_inclus": "château (aile des ministres nord)",
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; voir https://www.chateauversailles.fr/preparer-ma-visite/billets-tarifs?visite-tid=2",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "1725. Des alliés amérindiens à la cour de Versailles - visite de l'exposition",
+      "secteurs_inclus": [
+        "château (aile des ministres nord)",
+        "exposition temporaire"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; voir https://www.chateauversailles.fr/preparer-ma-visite/billets-tarifs?visite-tid=2",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Le Grand Dauphin - visite de l'exposition",
+      "secteurs_inclus": [
+        "château (aile des ministres nord)",
+        "exposition temporaire"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; voir https://www.chateauversailles.fr/preparer-ma-visite/billets-tarifs?visite-tid=2",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée - Royal cauchemar",
+      "secteurs_inclus": [
+        "château (aile des ministres nord)"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; parcours avec marches, non accessible PMR ; voir https://www.chateauversailles.fr/preparer-ma-visite/billets-tarifs?visite-tid=2",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée - Versailles fake news",
+      "secteurs_inclus": [
+        "château (aile des ministres nord)"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 - voir https://www.chateauversailles.fr/preparer-ma-visite/billets-tarifs?visite-tid=2",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée - Marie-Antoinette en privé",
+      "secteurs_inclus": [
+        "château (aile des ministres nord)",
+        "appartements de la Reine"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; nombreuses marches ; accessible handicap visuel ; rendez-vous Aile des Ministres Nord",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée - Le Grand Trianon : château de campagne",
+      "secteurs_inclus": [
+        "grand trianon"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite concert - Les chefs-d'œuvre de l'orgue classique français",
+      "secteurs_inclus": [
+        "chapelle royale (grand orgue)"
+      ],
+      "type_billet": "visite_concert",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h ; accessible PMR et handicap visuel ; rendez-vous Aile des Ministres Nord",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée - Les fantômes de Trianon",
+      "secteurs_inclus": [
+        "petit trianon"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; rendez-vous au Petit Trianon",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée - Les effets scéniques au théâtre de la Reine",
+      "secteurs_inclus": [
+        "théâtre de la Reine (petit trianon)"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; accessible handicap visuel ; rendez-vous au Petit Trianon",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée - Du château des rois au palais de la République",
+      "secteurs_inclus": [
+        "château (aile des ministres nord)"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; accessible PMR et handicap visuel ; rendez-vous Aile des Ministres Nord",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée - Le Petit Trianon de Marie-Antoinette",
+      "secteurs_inclus": [
+        "petit trianon"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; accessible handicap visuel ; rendez-vous au Petit Trianon",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée - Louis-Philippe en famille à Trianon",
+      "secteurs_inclus": [
+        "grand trianon"
+      ],
+      "type_billet": "grand trianon",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; accessible PMR et handicap visuel ; rendez-vous au Grand Trianon",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée - Chez les favorites du Roi",
+      "secteurs_inclus": [
+        "château (aile des ministres nord)"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h15 ; rendez-vous Aile des Ministres Nord",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée - Le Hameau de Marie-Antoinette à Marie-Louise",
+      "secteurs_inclus": [
+        "petit trianon"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h15 ; rendez-vous Aile des Ministres Nord",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée - Appartements privés des Rois",
+      "secteurs_inclus": [
+        "château (aile des ministres nord)"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; accessible handicap visuel ; rendez-vous Aile des Ministres Nord",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée - Un président chez le roi",
+      "secteurs_inclus": [
+        "grand trianon"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; accessible handicap visuel ; rendez-vous Aile des Ministres Nord",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée - Lieux cachés",
+      "secteurs_inclus": [
+        "château (aile des ministres nord)"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "10 € (+ droit d’entrée)",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; accessible handicap visuel ; rendez-vous Aile des Ministres Nord",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    },
+    {
+      "nom_billet": "Visite guidée malentendants LSF - Jardins et bosquets",
+      "secteurs_inclus": [
+        "château (aile des ministres nord)"
+      ],
+      "type_billet": "visite_guidée",
+      "tarif_plein": "7 € (+ droit d’entrée)",
+      "tarif_reduit": null,
+      "jours_horaires_particuliers": "Durée 1h30 ; accessible handicap visuel ; rendez-vous Aile des Ministres Nord",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "enfants de moins de 10 ans et pour les détenteurs de la carte Relais Culturels"
+    }
+  ]
+}

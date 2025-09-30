@@ -1,0 +1,17 @@
+.venv/
+.direnv/
+.pytype/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
+.env
+data/index/*
+data/raw/*
+data/clean/*
+data/pdf/*
+
+# Agentic RAG indexes
+data/index/faiss/
+data/index/faiss_enhanced/

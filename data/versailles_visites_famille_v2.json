@@ -1,0 +1,275 @@
+{
+  "metadata": {
+    "version_date": "20250929",
+    "url": "https://www.chateauversailles.fr/preparer-ma-visite/billets-tarifs?visite-tid=6",
+    "instruction generale": "Tout participant, même les plus jeunes, doit être doté de 2 billets (gratuits ou payants) : un pour la visite famille et un pour l'accès au Château ou au domaine de Trianon."
+  },
+  "items": [
+    {
+      "nom_billet": "Visite contée - Mon tout petit Jardin",
+      "secteurs_inclus": [
+        "Accueil du Petit Trianon"
+      ],
+      "type_billet": "visite_contée",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; vente réservée aux familles",
+      "age_mini": 1,
+      "age_maxi": 5,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Visite famille - Mon tout petit Versailles",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "visite_famille",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; vente réservée aux familles",
+      "age_mini": 1,
+      "age_maxi": 5,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Visite Tout petit - Versailles du bout des doigts",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "visite_famille",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; vente réservée aux familles",
+      "age_mini": 0.5,
+      "age_maxi": 3.0,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Visite contée famille - L'incroyable exploit de Sire Ananas Ier",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "visite_contée",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; vente réservée aux familles",
+      "age_mini": 3,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Visite contée famille - Le majestueux carrousel du Grand Dauphin",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "visite_contée",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; vente réservée aux familles",
+      "age_mini": 3,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Visite famille - Petits chasseurs de trésors : la lettre mystérieuse",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "visite_famille",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; vente réservée aux familles",
+      "age_mini": 3,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Visite famille - Petites histoires hivernales",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "visite_famille",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; vente réservée aux familles",
+      "age_mini": 5,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Secrets de tournage : Belfort & Lupin en famille",
+      "secteurs_inclus": [
+        "Auditorium – Pavillon Dufour"
+      ],
+      "type_billet": "événement_famille",
+      "tarif_plein": "0 €",
+      "tarif_reduit": null,
+      "jours_horaires_particuliers": "Durée 1h ; vente réservée aux familles",
+      "age_mini": null,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Atelier famille - Être ou paraître : l'art du costume à la Cour",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "visite_famille",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 2h ; vente réservée aux familles",
+      "age_mini": 6,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Visite famille - Versailles, toute une histoire !",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "visite_famille",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; vente réservée aux familles",
+      "age_mini": 6,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Visite famille - Dans le sillage du Grand Dauphin",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "visite_famille",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; vente réservée aux familles",
+      "age_mini": 7,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Visite famille - Petites histoires automnales",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "visite_famille",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; vente réservée aux familles",
+      "age_mini": 6,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Visite famille - Mon Trianon rêvé",
+      "secteurs_inclus": [
+        "Grand Trianon"
+      ],
+      "type_billet": "visite_famille",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; vente réservée aux familles",
+      "age_mini": 6,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Atelier famille - Secret des dorures",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "atelier_famille",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 2h ; vente réservée aux familles",
+      "age_mini": 6,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Visite famille - 24 heures dans la vie de Louis XV",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "atelier_famille",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 2h ; vente réservée aux familles",
+      "age_mini": 6,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Atelier famille - Danser à Versailles au rythme des amérindiens",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "atelier_famille",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; vente réservée aux familles",
+      "age_mini": 6,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Atelier famille - Animal fabuleux",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "atelier_famille",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 2h ; vente réservée aux familles",
+      "age_mini": 6,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Atelier famille - Construisons le château de Versailles",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "atelier_famille",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 2h ; vente réservée aux familles",
+      "age_mini": 7,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    },
+    {
+      "nom_billet": "Atelier famille - Petite graine d'artiste",
+      "secteurs_inclus": [
+        "Aile des Ministres Nord"
+      ],
+      "type_billet": "atelier_famille",
+      "tarif_plein": "10 €",
+      "tarif_reduit": "7 €",
+      "jours_horaires_particuliers": "Durée 1h30 ; vente réservée aux familles",
+      "age_mini": 0.5,
+      "age_maxi": null,
+      "conditions_tarif_reduit": "détenteurs de la carte « 1 an à Versailles », membres de la Société des Amis de Versailles et  mineurs de 10 à 17 ans les accompagnant, ainsi qu'aux personnes en situation de handicap et leur accompagnateur",
+      "conditions_gratuite": "avoir moins de 10 ans"
+    }
+  ]
+}
